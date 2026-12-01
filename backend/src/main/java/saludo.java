@@ -1,6 +1,6 @@
 package main.java;
 
-public class Saludo {
+public class saludo {
     public static String saludar() {
         return "Hola desde GitHub Packages";
     }
